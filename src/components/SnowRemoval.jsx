@@ -5,7 +5,7 @@ import {
 import { snowRemoval } from "../snowRemoval.js";
 
 // input snowfall in cm
-export function SnowRemoval({ cm }) {
+export function SnowRemoval({cm}) {
     //processing
     let equipment = snowRemoval(cm);
     // output the equipment
